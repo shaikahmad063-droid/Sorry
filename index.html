@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>I'm So Sorry! 🥺</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      font-family: 'Poppins', Arial, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(135deg, #ffdee9 0%, #b5fffc 100%);
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 20px;
+    }
+
+    .card {
+      background: rgba(255, 255, 255, 0.9);
+      padding: 30px;
+      border-radius: 20px;
+      box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+      text-align: center;
+      max-width: 400px;
+      width: 100%;
+      animation: fadeIn 1.2s ease-in-out;
+    }
+
+    .emoji {
+      font-size: 60px;
+      margin-bottom: 15px;
+      animation: bounce 2s infinite;
+    }
+
+    h1 {
+      color: #ff4b2b;
+      margin-bottom: 10px;
+      font-size: 24px;
+    }
+
+    p {
+      color: #555;
+      font-size: 15px;
+      line-height: 1.6;
+      margin-bottom: 20px;
+    }
+
+    .btn-group {
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+    }
+
+    button {
+      background: #ff4b2b;
+      color: white;
+      border: none;
+      padding: 12px 20px;
+      border-radius: 25px;
+      font-size: 15px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: transform 0.2s, background 0.3s;
+    }
+
+    button:hover {
+      background: #ff416c;
+      transform: scale(1.03);
+    }
+
+    .secondary-btn {
+      background: #70a1ff;
+    }
+
+    .secondary-btn:hover {
+      background: #1e90ff;
+    }
+
+    #secretMessage {
+      display: none;
+      margin-top: 20px;
+      padding: 15px;
+      background: #ffeaa7;
+      border-radius: 12px;
+      color: #d63031;
+      font-weight: bold;
+      animation: pop 0.5s ease-in-out forwards;
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+
+    @keyframes pop {
+      from { transform: scale(0.8); opacity: 0; }
+      to { transform: scale(1); opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card">
+    <div class="emoji" id="mainEmoji">🥺👉👈</div>
+    <h1 id="mainTitle">Hey... I'm Really Sorry!</h1>
+    <p id="mainText">
+      Mera woh matlab bilkul nahi tha. Mujhe pata hai maine galti ki hai, aur tumhara mood kharab kiya. Please mujhe maaf kardo? 
+    </p>
+
+    <div class="btn-group">
+      <button onclick="forgiveMe()">Maaf Kiya ❤️</button>
+      <button class="secondary-btn" onclick="showSecret()">Ek Choti Si Baat Aur... 🎁</button>
+    </div>
+
+    <div id="secretMessage">
+      Tum jab gussa hoti ho toh bilkul achhi nahi lagti (par cute lagti ho 🙈). Chal ab smile karo aur maaf kar do! ✨
+    </div>
+  </div>
+
+  <script>
+    function forgiveMe() {
+      document.getElementById('mainEmoji').innerText = '🎉💖✨';
+      document.getElementById('mainTitle').innerText = 'Yayyy! Thank You!';
+      document.getElementById('mainText').innerText = 'Best person ever! Vaada hai aage se aisa bilkul nahi hoga. Now smile! 😊';
+      document.getElementById('secretMessage').style.display = 'none';
+    }
+
+    function showSecret() {
+      const secret = document.getElementById('secretMessage');
+      secret.style.display = secret.style.display === 'block' ? 'none' : 'block';
+    }
+  </script>
+
+</body>
+  </html>
+  
